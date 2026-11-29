@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-23T11:44:14.760Z",
+  "generatedAt": "2026-11-29T14:13:06.983Z",
   "totals": {
     "js": {
-      "raw": 232451,
-      "gzip": 74979,
-      "brotli": 62055,
+      "raw": 232821,
+      "gzip": 75110,
+      "brotli": 62168,
       "count": 12
     },
     "css": {
@@ -14,9 +14,9 @@
       "count": 4
     },
     "html": {
-      "raw": 105070,
-      "gzip": 33776,
-      "brotli": 25839,
+      "raw": 106347,
+      "gzip": 33996,
+      "brotli": 26032,
       "count": 9
     },
     "images": {
@@ -38,16 +38,16 @@
       "brotli": 11173
     },
     {
-      "file": "assets/tdr-DJZTKZd-.js",
+      "file": "assets/tdr-JetaYLIn.js",
       "raw": 33986,
       "gzip": 4692,
       "brotli": 4058
     },
     {
-      "file": "assets/nav-Z2rj7C2H.js",
+      "file": "assets/nav-BdAHkIqL.js",
       "raw": 22383,
-      "gzip": 8009,
-      "brotli": 6508
+      "gzip": 8011,
+      "brotli": 6505
     },
     {
       "file": "groupguard/manual.html",
@@ -58,7 +58,7 @@
     {
       "file": "about.html",
       "raw": 19122,
-      "gzip": 5527,
+      "gzip": 5528,
       "brotli": 4256
     },
     {
@@ -81,39 +81,39 @@
     },
     {
       "file": "index.html",
-      "raw": 12741,
-      "gzip": 3541,
-      "brotli": 2808
+      "raw": 14018,
+      "gzip": 3761,
+      "brotli": 3002
     },
     {
-      "file": "assets/games-BXvYZtiM.js",
+      "file": "assets/games-D8V4ykRK.js",
       "raw": 11105,
       "gzip": 4244,
-      "brotli": 3383
+      "brotli": 3385
     },
     {
-      "file": "assets/theme-mode.min-cIjd2nug.js",
-      "raw": 10441,
-      "gzip": 4257,
-      "brotli": 3456
+      "file": "assets/theme-mode.min-CeiTw20L.js",
+      "raw": 10478,
+      "gzip": 4266,
+      "brotli": 3478
     },
     {
       "file": "down/nav/index.html",
       "raw": 9501,
-      "gzip": 3051,
-      "brotli": 2220
+      "gzip": 3052,
+      "brotli": 2223
     },
     {
       "file": "down/games/index.html",
       "raw": 9267,
-      "gzip": 3023,
+      "gzip": 3024,
       "brotli": 2222
     },
     {
       "file": "privacy.html",
       "raw": 8091,
-      "gzip": 3020,
-      "brotli": 2221
+      "gzip": 3021,
+      "brotli": 2218
     },
     {
       "file": "assets/tdr-B9NicexM.css",
@@ -128,22 +128,22 @@
       "brotli": 1861
     },
     {
-      "file": "404.html",
-      "raw": 5196,
-      "gzip": 1793,
-      "brotli": 1404
+      "file": "assets/main-BBVQAU3q.js",
+      "raw": 5478,
+      "gzip": 2860,
+      "brotli": 2134
     },
     {
-      "file": "assets/main-Hae966Y7.js",
-      "raw": 5145,
-      "gzip": 2740,
-      "brotli": 2042
+      "file": "404.html",
+      "raw": 5196,
+      "gzip": 1792,
+      "brotli": 1402
     },
     {
       "file": "down/tdr/index.html",
       "raw": 4678,
-      "gzip": 1813,
-      "brotli": 1275
+      "gzip": 1810,
+      "brotli": 1276
     }
   ],
   "warnings": []

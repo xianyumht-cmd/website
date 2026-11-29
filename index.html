@@ -286,6 +286,33 @@
       font-weight: 700;
     }
 
+    .shop-service .service-row { min-height: 0; padding-bottom: 4px; }
+
+    .shop-routes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 8px;
+      padding: 0 12px 10px;
+    }
+
+    .shop-route {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 36px;
+      padding: 0 9px;
+      border-radius: 4px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .shop-route--backup { color: var(--muted); }
+    .shop-route:hover, .shop-route:focus-visible {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
     .support-bar {
       display: flex;
       align-items: center;
@@ -363,6 +390,7 @@
       .hero-intro { gap: 23px; }
       h1 { font-size: clamp(57px, 18cqw, 86px); }
       .service-row { min-height: 78px; }
+      .shop-route { min-height: 44px; }
       .support-bar { gap: 9px 22px; }
     }
 
@@ -382,9 +410,9 @@
       *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
     }
   </style>
-  <script type="module" crossorigin src="./assets/main-Hae966Y7.js"></script>
+  <script type="module" crossorigin src="./assets/main-BBVQAU3q.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/shared-D8Z7HoHQ.js">
-  <link rel="modulepreload" crossorigin href="./assets/theme-mode.min-cIjd2nug.js">
+  <link rel="modulepreload" crossorigin href="./assets/theme-mode.min-CeiTw20L.js">
   <link rel="modulepreload" crossorigin href="./assets/language-switcher.min-DfFYz8TR.js">
   <link rel="stylesheet" crossorigin href="./assets/theme-mode-BzszGBTo.css">
 </head>
@@ -393,7 +421,7 @@
     <header class="topbar">
       <a class="brand" href="/">脚本.top</a>
       <nav class="top-nav" aria-label="主要入口">
-        <a href="https://an.24vv.cn/s/" target="_blank" rel="noopener noreferrer">超凡发卡</a>
+        <a href="https://an.ylyr.cn/s/" target="_blank" rel="noopener noreferrer">超凡发卡</a>
         <a href="https://kkk.ewnco.cn/shop/99BA0CEF" target="_blank" rel="noopener noreferrer">租号陪玩</a>
         <a href="/down/nav/">下载中心</a>
         <a href="/about.html">商务合作</a>
@@ -419,11 +447,18 @@
         <div>
           <div class="directory-head">服务目录</div>
           <nav class="service-index" aria-label="业务入口">
-            <a class="service-row" id="qunliao1" href="https://an.24vv.cn/s/" target="_blank" rel="noopener noreferrer" aria-label="超凡发卡入口">
-              <span class="service-title">超凡发卡</span>
-              <span class="service-copy">购买与自动发货</span>
-              <span class="service-action" aria-hidden="true">→</span>
-            </a>
+            <div class="shop-service">
+              <a class="service-row" id="qunliao1" href="https://an.ylyr.cn/s/" target="_blank" rel="noopener noreferrer" aria-label="超凡发卡入口">
+                <span class="service-title">超凡发卡</span>
+                <span class="service-copy">购买与自动发货</span>
+                <span class="service-action" aria-hidden="true">→</span>
+              </a>
+              <div class="shop-routes" role="group" aria-label="发卡访问线路">
+                <a class="shop-route" id="shop-route-primary" href="https://an.ylyr.cn/s/" target="_blank" rel="noopener noreferrer"><span>线路 1</span><span aria-hidden="true">↗</span></a>
+                <a class="shop-route" id="shop-route-secondary" href="https://an.tmuc.cn/s/" target="_blank" rel="noopener noreferrer"><span>线路 2</span><span aria-hidden="true">↗</span></a>
+                <a class="shop-route shop-route--backup" id="qunliao5" href="https://an.24vv.cn/s/" target="_blank" rel="noopener noreferrer"><span>备用线路</span><span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
             <a class="service-row" id="qunliao3" href="https://kkk.ewnco.cn/shop/99BA0CEF" target="_blank" rel="noopener noreferrer" aria-label="租号陪玩入口">
               <span class="service-title">租号陪玩</span>
               <span class="service-copy">全区租号与陪玩入口</span>
@@ -438,7 +473,6 @@
           <div class="support-bar">
             <span class="support-label">服务支持 / Support</span>
             <div class="support-links">
-              <a class="text-link" id="qunliao5" href="https://an.krlkm.cn/s/" target="_blank" rel="noopener noreferrer">备用发卡</a>
               <a class="text-link" id="qunliao6" href="https://d.qkang.com/F34A3F2C" target="_blank" rel="noopener noreferrer">备用租号</a>
             </div>
           </div>
