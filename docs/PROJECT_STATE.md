@@ -1,5 +1,11 @@
 # Project State
 
+## 2026-11-29 — Home card shop routes
+
+- Home groups the two regular card-shop routes and one backup under the existing single service entry. The primary title, top navigation and shared footer use route 1; the old backup address is retired.
+- Native anchors preserve direct navigation and use existing theme tokens and wrapping; the link configuration and Chinese/English labels are aligned. Browser regression tests intercept the destinations locally rather than accessing the shops.
+- Source changes require the existing quality gate and guarded publication to main before production can be marked current.
+
 ## 2026-11-23 — NAV and home visual refinement
 
 - NAV light mode uses the home palette; the dark theme is preserved.

@@ -16,6 +16,9 @@ const translations = {
   "进入服务 →": "Open service ->",
   "服务支持 / Support": "Service Support",
   "备用发卡": "Backup Shop",
+  "线路 1": "Route 1",
+  "线路 2": "Route 2",
+  "备用线路": "Backup route",
   "备用租号": "Backup Rental",
   "24 小时自助服务 · 资源持续更新": "24/7 self-service · Resources kept up to date",
   "发卡、租号": "Cards and Rentals",
@@ -52,6 +55,7 @@ const attributeTranslations = {
   "切换语言": "Switch language",
   "业务入口": "Business entries",
   "超凡发卡入口": "Card shop entry",
+  "发卡访问线路": "Card shop routes",
   "租号陪玩入口": "Account rental entry",
   "下载中心入口": "Download center entry",
   "MySSL 安全认证": "MySSL security certification"

@@ -239,7 +239,11 @@ test('Home keeps service actions in the row and exposes backup links on mobile',
   await page.setViewportSize({ width: 375, height: 667 })
   await page.goto('/')
   await expect(page.locator('.service-copy')).toHaveCount(3)
-  await expect(page.locator('.support-links a')).toHaveCount(2)
+  await expect(page.locator('.support-links a')).toHaveCount(1)
+  await expect(page.locator('.shop-routes a')).toHaveCount(3)
+  for (const route of await page.locator('.shop-routes a').all()) {
+    await expect(route).toBeInViewport({ ratio: 1 })
+  }
   for (const copy of await page.locator('.service-copy').all()) {
     await expect(copy).toBeVisible()
   }

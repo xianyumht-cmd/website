@@ -7,6 +7,8 @@ window.locationApp = window.locationApp || {};
 
 const linkConfig = {
     qunliao1: siteConfig.links.shop,
+    'shop-route-primary': siteConfig.links.shop,
+    'shop-route-secondary': siteConfig.links.secondaryShop,
     qunliao2: siteConfig.links.blog,
     qunliao3: siteConfig.links.rent,
     qunliao4: siteConfig.links.nav,
@@ -40,6 +42,11 @@ function initializeLinks() {
     Object.keys(linkConfig).forEach(id => {
         const element = document.getElementById(id);
         if (element) {
+            // Keep the shop routes native so each link supports normal browser navigation.
+            if (['qunliao1', 'qunliao5', 'shop-route-primary', 'shop-route-secondary'].includes(id) && element instanceof HTMLAnchorElement) {
+                element.href = linkConfig[id];
+                return;
+            }
             console.log('Found element:', id);
             element.style.cursor = 'pointer';
             element.addEventListener('click', function(e) {
