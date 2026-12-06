@@ -34,7 +34,6 @@ zh: {
     s("BGX专区","BGX专区","fa fa-xing-square",[]),
     s("天卡专区","天卡专区","fa fa-book",[
       i("HE B","天卡资源","https://wwauv.lanzn.com/b00ybhuead","HEB"),
-      i("Space","Space","https://wwayq.lanzouq.com/b00odtjzsf","S"),
       i("MD","天卡资源","https://wwbls.lanzouq.com/b0rbeyvra","MD"),
       i("KDA","天卡资源","http://49.235.141.222:1000","KDA"),
       i("acme","密码：8888","https://wwer.ysupan.com","A"),
@@ -43,7 +42,13 @@ zh: {
       i("SPOT","密码：123","https://wwavz.lanzout.com/s/Spotyyds","SP"),
       i("SF","天卡资源","https://wwbuq.lanzouu.com/b00jfjslcb","SF"),
       i("MAX","MAX网盘","https://wwalp.lanzout.com/s/MAXniubi","MAX"),
-      i("EX","密码：123","https://wwus.lanzoum.com/b0zl8q8rg","EX")
+      i("EX","密码：123","https://wwus.lanzoum.com/b0zl8q8rg","EX"),
+      i("Sword","密码：8888","https://sword.fuzhunb.com/","Sword"),
+      i("TTS","密码：123","https://wwaql.lanzouu.com/b002wedjcj","TTS"),
+      i("NB","下载地址","https://share.feijipan.com/s/fAf8cgMy","NB"),
+      i("WJ","密码：123","https://wwbdx.lanzouu.com/s/wnbyyds","WJ"),
+      i("RC","下载地址","https://share.feijipan.com/s/58xxTsL1","RC"),
+      i("BM","下载地址","https://wwbuq.lanzoum.com/b00jfs4foh","BM")
     ]),
     s("周卡专区","周卡专区","fa fa-google-wallet",[
       i("LEI","周卡资源","http://211.154.22.179:88/3","L"),
@@ -53,8 +58,8 @@ zh: {
       i("app","周卡资源","https://wwbuq.lanzouu.com/b00jfkosle","App"),
       i("乡里别","密码：xiang","https://wwus.lanzoum.com/s/xianglibie","乡"),
       i("jinX","密码：JinXNB","https://wwavz.lanzout.com/s/baobaoniubi","JX"),
-      i("LX","密码：lx","https://wwus.lanzoum.com/b0zl9rp0d","LX"),
-      i("LK","周卡资源","https://zkgame.lanzoul.com/b00v0ctduh","LK")
+      i("LK","周卡资源","https://zkgame.lanzoul.com/b00v0ctduh","LK"),
+      i("LF","密码：123","https://wwalp.lanzout.com/b01euznwbi","LF")
     ]),
     s("月卡专区","月卡专区","fa fa-delicious",[
       i("Noble","需要请联系微信客服，强烈推荐","https://install.noble.vin/","N",{"tooltip":"NS"}),
@@ -64,7 +69,7 @@ zh: {
     ]),
     s("一体化区","一体化区","fa fa-y-combinator-square",[
       i("无心","无心一体走砍 密码：hhwn","https://wud.lanzoul.com/b00hq90ire","无"),
-      i("NS","Noble 下载地址","https://download.noble.vin/","NS")
+      i("NE","下载地址","https://wwbry.lanzn.com/b0188u9p5i","NE")
     ]),
     s("云顶专区","云顶专区","fa fa-trello",[
       i("鸡你太美","下棋助手，密码：888","https://wwaoj.lanzoul.com/s/ydjntm4","鸡"),
@@ -152,7 +157,6 @@ zh: {
     s("BGX专区","BGX Zone","fa fa-xing-square",[]),
     s("天卡专区","Daily Card Zone","fa fa-book",[
       i("HE B","Daily-card resource","https://wwauv.lanzn.com/b00ybhuead","HEB"),
-      i("Space","Space","https://wwayq.lanzouq.com/b00odtjzsf","S"),
       i("MD","Daily-card resource","https://wwbls.lanzouq.com/b0rbeyvra","MD"),
       i("KDA","Daily-card resource","http://49.235.141.222:1000","KDA"),
       i("acme","Password: 8888","https://wwer.ysupan.com","A"),
@@ -161,7 +165,13 @@ zh: {
       i("SPOT","Password: 123","https://wwavz.lanzout.com/s/Spotyyds","SP"),
       i("SF","Daily-card resource","https://wwbuq.lanzouu.com/b00jfjslcb","SF"),
       i("MAX","MAX download","https://wwalp.lanzout.com/s/MAXniubi","MAX"),
-      i("EX","Password: 123","https://wwus.lanzoum.com/b0zl8q8rg","EX")
+      i("EX","Password: 123","https://wwus.lanzoum.com/b0zl8q8rg","EX"),
+      i("Sword","Password: 8888","https://sword.fuzhunb.com/","Sword"),
+      i("TTS","Password: 123","https://wwaql.lanzouu.com/b002wedjcj","TTS"),
+      i("NB","Download","https://share.feijipan.com/s/fAf8cgMy","NB"),
+      i("WJ","Password: 123","https://wwbdx.lanzouu.com/s/wnbyyds","WJ"),
+      i("RC","Download","https://share.feijipan.com/s/58xxTsL1","RC"),
+      i("BM","Download","https://wwbuq.lanzoum.com/b00jfs4foh","BM")
     ]),
     s("周卡专区","Weekly Card Zone","fa fa-google-wallet",[
       i("LEI","Weekly-card resource","http://211.154.22.179:88/3","L"),
@@ -171,8 +181,8 @@ zh: {
       i("app","Weekly-card resource","https://wwbuq.lanzouu.com/b00jfkosle","App"),
       i("乡里别","Password: xiang","https://wwus.lanzoum.com/s/xianglibie","乡"),
       i("jinX","Password: JinXNB","https://wwavz.lanzout.com/s/baobaoniubi","JX"),
-      i("LX","Password: lx","https://wwus.lanzoum.com/b0zl9rp0d","LX"),
-      i("LK","Weekly-card resource","https://zkgame.lanzoul.com/b00v0ctduh","LK")
+      i("LK","Weekly-card resource","https://zkgame.lanzoul.com/b00v0ctduh","LK"),
+      i("LF","Password: 123","https://wwalp.lanzout.com/b01euznwbi","LF")
     ]),
     s("月卡专区","Monthly Card Zone","fa fa-delicious",[
       i("KS","KS with built-in hamburger, supports BGX - Registration open during holidays - Password: 112233","https://wwer.lanzouw.com/b00y9snm5i","K"),
@@ -180,8 +190,7 @@ zh: {
     ]),
     s("一体化区","Integrated Zone","fa fa-y-combinator-square",[
       i("Wuxin","Wuxin integrated kiting - Password: hhwn","https://wud.lanzoul.com/b00hq90ire","Wuxin"),
-      i("TE","TE foreign integrated","https://wwjv.lanzouv.com/b02z1mtkzg","T"),
-      i("NB","Integrated NB - NB is just the name, not that it's awesome - Password: 123","https://wwsi.lanzouq.com/b00pzt0cng","N")
+      i("NE","Download","https://wwbry.lanzn.com/b0188u9p5i","NE")
     ]),
     s("云顶专区","TFT Zone","fa fa-trello",[
       i("Ji Ni Tai Mei","TFT helper, password: 888","https://wwaoj.lanzoul.com/s/ydjntm4","J"),
