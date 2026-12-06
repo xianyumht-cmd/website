@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T14:13:06.983Z",
+  "generatedAt": "2026-12-06T08:42:24.511Z",
   "totals": {
     "js": {
-      "raw": 232821,
-      "gzip": 75110,
-      "brotli": 62168,
+      "raw": 233359,
+      "gzip": 75176,
+      "brotli": 62224,
       "count": 12
     },
     "css": {
@@ -16,7 +16,7 @@
     "html": {
       "raw": 106347,
       "gzip": 33996,
-      "brotli": 26032,
+      "brotli": 26037,
       "count": 9
     },
     "images": {
@@ -44,10 +44,10 @@
       "brotli": 4058
     },
     {
-      "file": "assets/nav-BdAHkIqL.js",
-      "raw": 22383,
-      "gzip": 8011,
-      "brotli": 6505
+      "file": "assets/nav-DNsDJVOH.js",
+      "raw": 22921,
+      "gzip": 8077,
+      "brotli": 6561
     },
     {
       "file": "groupguard/manual.html",
@@ -101,7 +101,7 @@
       "file": "down/nav/index.html",
       "raw": 9501,
       "gzip": 3052,
-      "brotli": 2223
+      "brotli": 2228
     },
     {
       "file": "down/games/index.html",
