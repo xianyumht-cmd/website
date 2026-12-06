@@ -1,0 +1,47 @@
+name: NAV dependency repair (isolated)
+on:
+  push:
+    branches: [fix/nav-dependency-audit-20261206]
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Inspect exact audit findings
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm audit --json > "$RUNNER_TEMP/audit-before.json" || test "$?" = 1
+          node -e 'const a=require(process.env.RUNNER_TEMP+"/audit-before.json");if(!a.vulnerabilities)throw Error("Audit unavailable");for(const [name,v] of Object.entries(a.vulnerabilities))if(["high","critical"].includes(v.severity))console.log(JSON.stringify({name,...v}));'
+      - name: Attempt compatible dependency repair (no force)
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm audit fix --package-lock-only --ignore-scripts --no-force || test "$?" = 1
+          npm audit --json > "$RUNNER_TEMP/audit-after.json" || test "$?" = 1
+          node -e 'const a=require(process.env.RUNNER_TEMP+"/audit-after.json");if(!a.vulnerabilities)throw Error("Audit unavailable");for(const [name,v] of Object.entries(a.vulnerabilities))if(["high","critical"].includes(v.severity))console.log(JSON.stringify({name,...v}));console.log(JSON.stringify(a.metadata));'
+          git diff --stat -- package.json package-lock.json
+          npm run audit:gate
+      - name: Preserve clean candidate for the original release pipeline
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --quiet -- package.json package-lock.json && { echo "No dependency manifest changes"; exit 0; }
+          base=19aec1f147382cfcfade725d4578a7caaaadc990
+          candidate="$RUNNER_TEMP/nav-dependency-candidate"
+          git worktree add --detach "$candidate" "$base"
+          cp package.json package-lock.json "$candidate/"
+          git -C "$candidate" config user.name "github-actions[bot]"
+          git -C "$candidate" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$candidate" add package.json package-lock.json
+          git -C "$candidate" commit -m "fix(deps): resolve audit findings with compatible dependency updates"
+          git -C "$candidate" push origin HEAD:refs/heads/fix/nav-dependency-candidate-20261206
+          git worktree remove "$candidate"
